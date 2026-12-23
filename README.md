@@ -1,130 +1,91 @@
-<!-- Header -->
-<h1 align="center">Hi 👋, I'm Bharat Sharma</h1>
-<h3 align="center">A passionate Software & Data Engineer</h3>
+<h1 align="center">Hi, I'm Bharat 👋</h1>
 
-<!-- Quick intro -->
 <p align="center">
-  🌱 Currently learning <b>DevOps</b> • 👯 Open to collaborating on <b>AI/ML projects</b> • ⚡ Fun fact: <b>Jack of all trades</b>
+  I'm a computer science master's student at UIUC. I build AI agents, train models and dig through data.<br>
+  I'm looking for a <b>Summer 2027 internship</b> in AI, machine learning or data.
 </p>
 
-<!-- Social + Portfolio -->
 <p align="center">
-  <a href="https://linkedin.com/in/bharat-sharma1" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Bharat%20Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:bharat.sharma.cs05@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-bharat.sharma.cs05%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://kaushik018.github.io/BharatSharma.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-1F425F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
-  </a>
+  <a href="https://kaushik018.github.io/BharatSharma.github.io/"><img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://kaushik018.github.io/BharatSharma.github.io/Bharat_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1F883D?style=for-the-badge" alt="Resume"></a>
+  <a href="https://www.linkedin.com/in/bharat-sharma1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:bharat.sharma.cs05@gmail.com"><img src="https://img.shields.io/badge/Email-D1242F?style=for-the-badge" alt="Email"></a>
 </p>
 
-<!-- Anime Intro GIF (host externally to avoid repo bloat) -->
-<p align="center">
-  <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" alt="Anime intro hello" width="480"/>
-</p>
+```console
+$ git log --graph bharat
 
----
+*   Dec 2027  UIUC: finish a master's in CS
+|\
+| * Jun 2027  internship: AI, machine learning or data   <- still open
+|/
+*   Aug 2026  UIUC: start a master's in CS
+|\
+| * Nov 2025  Modela: start the company, build chatbots for small businesses
+|/
+*   Aug 2025  Toledo: finish a BS in CS and engineering
+|\
+| * Jun 2025  ARK Infosolutions: build a talking AI interviewer
+| * May 2024  Toledo: research health sensors and ESP32 boards
+| * Jun 2023  Park Place Technologies: connect Azure to security tools
+|/
+*   Aug 2022  Toledo: start college
+```
 
-## About me
-- Software & Data Engineer with experience across backend, ML systems, and cloud-native stacks.  
-- Building AI features end to end: data pipelines → model integration → APIs → front-end/UI.  
-- Learning DevOps to ship faster with CI/CD, IaC, and container orchestration.
+## Code worth opening
 
----
+My [portfolio](https://kaushik018.github.io/BharatSharma.github.io/) has the demos. This page is for people who'd rather read the code.
 
-## Core skills
-<!-- Languages -->
-**Languages**  
+### 📞 [Intelligent Agent Escalation Platform](https://github.com/kaushik018/Intelligent-Agent-Escalation-Platform)
+
+A voice agent that takes calls for a made-up salon and asks a person when it gets stuck. Start with [`knowledge.py`](https://github.com/kaushik018/Intelligent-Agent-Escalation-Platform/blob/main/backend/knowledge.py), which finds saved answers by meaning, then [`test_busy_line.py`](https://github.com/kaushik018/Intelligent-Agent-Escalation-Platform/blob/main/backend/tests/test_busy_line.py), which rings it 100 times at once. Built with LiveKit, the OpenAI API, FastAPI and React.
+
+[![Right answer in the top 5: 90%](https://img.shields.io/badge/right_answer_in_top_5-90%25-1F883D)](https://github.com/kaushik018/Intelligent-Agent-Escalation-Platform#results) [![With keyword search: 58%](https://img.shields.io/badge/with_keyword_search-58%25-6E7781)](https://github.com/kaushik018/Intelligent-Agent-Escalation-Platform#results) [![100 test calls at once: 100 answered](https://img.shields.io/badge/100_test_calls_at_once-100_answered-1F883D)](https://github.com/kaushik018/Intelligent-Agent-Escalation-Platform#results)
+
+### 💳 [CrePI](https://github.com/kaushik018/CrePI)
+
+A credit model that gives its reasons. [`train_model.py`](https://github.com/kaushik018/CrePI/blob/main/credit-score-backend/ml_model/train_model.py) trains and tests it on 30,000 real credit card records. [`scorer.py`](https://github.com/kaushik018/CrePI/blob/main/credit-score-backend/ml_model/scorer.py) turns its output into a score, the reasons behind it and a plan to raise it. Built with scikit-learn, FastAPI and React.
+
+[![Accuracy: 82%](https://img.shields.io/badge/accuracy-82%25-1F883D)](https://github.com/kaushik018/CrePI#results) [![Guessing everyone pays: 78%](https://img.shields.io/badge/guessing_everyone_pays-78%25-6E7781)](https://github.com/kaushik018/CrePI#results) [![ROC-AUC: 0.73](https://img.shields.io/badge/ROC--AUC-0.73-0969DA)](https://github.com/kaushik018/CrePI#results)
+
+### ⚖️ [Asymmetric Fallacy Detection](https://github.com/jainatharva21/Asymmetric-Fallacy-Detection)
+
+Five of us tested whether language models are harsher on arguments they disagree with. They are. I wrote the rules for the test: the [codebook](https://github.com/jainatharva21/Asymmetric-Fallacy-Detection/blob/main/R2%20Documents/Fallacy%20Codebook%20v1.md) of six fallacies and the [protocol](https://github.com/jainatharva21/Asymmetric-Fallacy-Detection/blob/main/R2%20Documents/Stance%20Measurement%20Protocol%20v1.md) for measuring what each model believes. Built with PyTorch and Hugging Face.
+
+[![Biased: 8 of 8 models](https://img.shields.io/badge/biased-8_of_8_models-D1242F)](https://github.com/jainatharva21/Asymmetric-Fallacy-Detection#results) [![Opposing arguments flagged: 44 to 48 percentage points more often](https://img.shields.io/badge/opposing_arguments_flagged-44_to_48_points_more_often-D1242F)](https://github.com/jainatharva21/Asymmetric-Fallacy-Detection#results)
+
+### 🚌 [MTD Route Reliability](https://mtd-reliability-tl22hufhdq-uc.a.run.app)
+
+A live app by four of us that shows how weather affects the buses in Champaign-Urbana. The [reliability page](https://mtd-reliability-tl22hufhdq-uc.a.run.app/reliability) runs on SQL I wrote. Built with MySQL on Google Cloud.
+
+[![Departures: more than 670,000](https://img.shields.io/badge/departures-670,000%2B-0969DA)](https://mtd-reliability-tl22hufhdq-uc.a.run.app/reliability) [![Rain adds 13 seconds](https://img.shields.io/badge/rain_adds-13_seconds-0969DA)](https://mtd-reliability-tl22hufhdq-uc.a.run.app/reliability)
+
+Also on here: [BiteBot](https://github.com/kaushik018/BiteBot), an iPhone app that helps you pick a restaurant over chat, and [Snaplate](https://github.com/kaushik018/Snaplate), which finds license plates on a webcam.
+
+## Tools
+
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Java-437291?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"><br>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"><br>
+  <img src="https://img.shields.io/badge/LLMs-8250DF?style=flat-square" alt="LLMs">
+  <img src="https://img.shields.io/badge/RAG-8250DF?style=flat-square" alt="RAG">
+  <img src="https://img.shields.io/badge/AI_agents-8250DF?style=flat-square" alt="AI agents">
+  <img src="https://img.shields.io/badge/LLM_evaluation-8250DF?style=flat-square" alt="LLM evaluation">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/OpenAI_API-10A37F?style=flat-square" alt="OpenAI API"><br>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS">
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square" alt="Azure">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square" alt="MySQL">
 </p>
-
-**Frameworks & Libraries**  
-<p>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React%20Native-61DAFB?style=flat&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white"/>
-</p>
-
-**AI/ML & Data**  
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white"/>
-</p>
-
-**Cloud & DevOps**  
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white"/>
-</p>
-
-**Databases**  
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white"/>
-</p>
-
-**Other**  
-<p>
-  <img src="https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white"/>
-</p>
-
----
-
-## Featured projects
-- 3D AI Interview Coach (Unity, GPT, Azure Speech, C#/.NET) – voice-based mock interviews with coordinated prompts and session flows.  
-- BiteBot iOS App (SwiftUI, Firebase, Google Places) – restaurant discovery with chat-driven flows and Firestore integration.  
-- Distributed Data Stack (Docker, Kafka, Redis, MariaDB, Spark) – local dev cluster and ETL foundations.
-
-Explore more at the portfolio link above.
-
----
-
-## GitHub stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=kaushik018&show_icons=true&theme=tokyonight" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kaushik018&layout=compact&theme=tokyonight" alt="Top Languages" height="165"/>
-</p>
-
----
-
-## Let’s connect
-- 📫 Reach out: **bharat.sharma.cs05@gmail.com**  
-- 💼 Collaborations: **AI/ML**, **data platforms**, **full‑stack**  
-- 🎯 Open to internships, contract, and full-time roles
-
-<!-- Tips:
-- To customize badges, see shields.io.
-- Host GIFs externally (e.g., Giphy) to avoid large binaries in your repo.
-- Create a public repo named exactly your username with README.md to enable profile README.
--->
