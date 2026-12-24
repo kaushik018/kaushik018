@@ -33,6 +33,7 @@ $ git log --graph bharat
 | * Jun 2023  Park Place Technologies: connect Azure to security tools
 |/
 *   Sep 2021  Thapar: start college in India
+```
 
 ## Code worth opening
 
