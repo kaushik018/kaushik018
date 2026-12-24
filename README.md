@@ -27,10 +27,12 @@ $ git log --graph bharat
 |\
 | * Jun 2025  ARK Infosolutions: build a talking AI interviewer
 | * May 2024  Toledo: research health sensors and ESP32 boards
+|/
+*   Aug 2023  Toledo: transfer in to finish the degree
+|\
 | * Jun 2023  Park Place Technologies: connect Azure to security tools
 |/
-*   Aug 2023  Toledo: start college
-```
+*   Sep 2021  Thapar: start college in India
 
 ## Code worth opening
 
