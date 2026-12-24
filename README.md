@@ -29,7 +29,7 @@ $ git log --graph bharat
 | * May 2024  Toledo: research health sensors and ESP32 boards
 | * Jun 2023  Park Place Technologies: connect Azure to security tools
 |/
-*   Aug 2022  Toledo: start college
+*   Aug 2023  Toledo: start college
 ```
 
 ## Code worth opening
